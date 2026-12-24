@@ -1,0 +1,729 @@
+{
+  "version": 1,
+  "targets": [
+    "frontend/src",
+    "frontend/index.html"
+  ],
+  "items": [
+    {
+      "kind": "file",
+      "value": "frontend/src/App.tsx",
+      "file": "frontend/src/App.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#main-content",
+      "line": 93,
+      "file": "frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onOpenCommandPalette setCommandOpen",
+      "line": 105,
+      "file": "frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onOpenProject handleOpenProjectFromSkill",
+      "line": 116,
+      "file": "frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSelectProject setSelectedProject",
+      "line": 122,
+      "file": "frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onOpenChange setCommandOpen",
+      "line": 149,
+      "file": "frontend/src/App.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "main-content",
+      "line": 109,
+      "file": "frontend/src/App.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/common/AnimatedCounter.tsx",
+      "file": "frontend/src/components/common/AnimatedCounter.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/common/BackToTop.tsx",
+      "file": "frontend/src/components/common/BackToTop.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick scrollToTop",
+      "line": 30,
+      "file": "frontend/src/components/common/BackToTop.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/common/BrandIcons.tsx",
+      "file": "frontend/src/components/common/BrandIcons.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/common/CommandPalette.tsx",
+      "file": "frontend/src/components/common/CommandPalette.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onOpenChange onOpenChange",
+      "line": 97,
+      "file": "frontend/src/components/common/CommandPalette.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSelect jumpToSection",
+      "line": 105,
+      "file": "frontend/src/components/common/CommandPalette.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSelect handleCopyEmail",
+      "line": 115,
+      "file": "frontend/src/components/common/CommandPalette.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSelect handleToggleTheme",
+      "line": 120,
+      "file": "frontend/src/components/common/CommandPalette.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSelect openExternal",
+      "line": 132,
+      "file": "frontend/src/components/common/CommandPalette.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSelect openExternal",
+      "line": 137,
+      "file": "frontend/src/components/common/CommandPalette.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSelect openExternal",
+      "line": 142,
+      "file": "frontend/src/components/common/CommandPalette.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/common/CursorGlow.tsx",
+      "file": "frontend/src/components/common/CursorGlow.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/common/EasterEggConfetti.tsx",
+      "file": "frontend/src/components/common/EasterEggConfetti.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/common/MagneticButton.tsx",
+      "file": "frontend/src/components/common/MagneticButton.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onMouseMove handleMouseMove",
+      "line": 34,
+      "file": "frontend/src/components/common/MagneticButton.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onMouseLeave handleMouseLeave",
+      "line": 35,
+      "file": "frontend/src/components/common/MagneticButton.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/common/ScrollProgressBar.tsx",
+      "file": "frontend/src/components/common/ScrollProgressBar.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/common/SectionHeader.tsx",
+      "file": "frontend/src/components/common/SectionHeader.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/common/SpotlightCard.tsx",
+      "file": "frontend/src/components/common/SpotlightCard.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onMouseMove handleMove",
+      "line": 45,
+      "file": "frontend/src/components/common/SpotlightCard.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onMouseLeave handleLeave",
+      "line": 46,
+      "file": "frontend/src/components/common/SpotlightCard.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/common/ThemeProvider.tsx",
+      "file": "frontend/src/components/common/ThemeProvider.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/common/Toast.tsx",
+      "file": "frontend/src/components/common/Toast.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/layout/Footer.tsx",
+      "file": "frontend/src/components/layout/Footer.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/layout/Navbar.tsx",
+      "file": "frontend/src/components/layout/Navbar.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#hero",
+      "line": 55,
+      "file": "frontend/src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onOpenCommandPalette",
+      "line": 97,
+      "file": "frontend/src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleThemeClick",
+      "line": 107,
+      "file": "frontend/src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMobileOpen",
+      "line": 126,
+      "file": "frontend/src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMobileOpen",
+      "line": 145,
+      "file": "frontend/src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMobileOpen",
+      "line": 163,
+      "file": "frontend/src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMobileOpen",
+      "line": 177,
+      "file": "frontend/src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMobileOpen",
+      "line": 194,
+      "file": "frontend/src/components/layout/Navbar.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/sections/AboutSection.tsx",
+      "file": "frontend/src/components/sections/AboutSection.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "about",
+      "line": 10,
+      "file": "frontend/src/components/sections/AboutSection.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/sections/CertificationsSection.tsx",
+      "file": "frontend/src/components/sections/CertificationsSection.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleCategoryChange",
+      "line": 118,
+      "file": "frontend/src/components/sections/CertificationsSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setShowAll",
+      "line": 193,
+      "file": "frontend/src/components/sections/CertificationsSection.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "certifications",
+      "line": 38,
+      "file": "frontend/src/components/sections/CertificationsSection.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/sections/ContactSection.tsx",
+      "file": "frontend/src/components/sections/ContactSection.tsx",
+      "line": 1
+    },
+    {
+      "kind": "field",
+      "value": "website",
+      "line": 159,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "name",
+      "line": 177,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "email",
+      "line": 207,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "message",
+      "line": 237,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit handleSubmit",
+      "line": 155,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange handleChange",
+      "line": 166,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange handleChange",
+      "line": 183,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange handleChange",
+      "line": 213,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange handleChange",
+      "line": 243,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleCopyEmail",
+      "line": 323,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "contact",
+      "line": 129,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "contact-website",
+      "line": 160,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "contact-name",
+      "line": 178,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "contact-name-error",
+      "line": 192,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "contact-email",
+      "line": 208,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "contact-email-error",
+      "line": 222,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "contact-message",
+      "line": 238,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "contact-message-error",
+      "line": 252,
+      "file": "frontend/src/components/sections/ContactSection.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/sections/EducationSection.tsx",
+      "file": "frontend/src/components/sections/EducationSection.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "education",
+      "line": 9,
+      "file": "frontend/src/components/sections/EducationSection.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/sections/ExperienceSection.tsx",
+      "file": "frontend/src/components/sections/ExperienceSection.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick toggleExpand",
+      "line": 91,
+      "file": "frontend/src/components/sections/ExperienceSection.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "experience",
+      "line": 36,
+      "file": "frontend/src/components/sections/ExperienceSection.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/sections/HeroSection.tsx",
+      "file": "frontend/src/components/sections/HeroSection.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#projects",
+      "line": 105,
+      "file": "frontend/src/components/sections/HeroSection.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "#contact",
+      "line": 114,
+      "file": "frontend/src/components/sections/HeroSection.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "hero",
+      "line": 53,
+      "file": "frontend/src/components/sections/HeroSection.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/sections/HeroTelemetryShowcase.tsx",
+      "file": "frontend/src/components/sections/HeroTelemetryShowcase.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onMouseMove handleMouseMove",
+      "line": 86,
+      "file": "frontend/src/components/sections/HeroTelemetryShowcase.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onMouseLeave handleMouseLeave",
+      "line": 87,
+      "file": "frontend/src/components/sections/HeroTelemetryShowcase.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "modernAreaFill",
+      "line": 133,
+      "file": "frontend/src/components/sections/HeroTelemetryShowcase.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/sections/ProjectsSection.tsx",
+      "file": "frontend/src/components/sections/ProjectsSection.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onSelectProject",
+      "line": 43,
+      "file": "frontend/src/components/sections/ProjectsSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onKeyDown e.preventDefault",
+      "line": 44,
+      "file": "frontend/src/components/sections/ProjectsSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick e.stopPropagation",
+      "line": 76,
+      "file": "frontend/src/components/sections/ProjectsSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onSelectProject",
+      "line": 91,
+      "file": "frontend/src/components/sections/ProjectsSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onSelectProject",
+      "line": 118,
+      "file": "frontend/src/components/sections/ProjectsSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onKeyDown e.preventDefault",
+      "line": 119,
+      "file": "frontend/src/components/sections/ProjectsSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick e.stopPropagation",
+      "line": 157,
+      "file": "frontend/src/components/sections/ProjectsSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onSelectProject",
+      "line": 192,
+      "file": "frontend/src/components/sections/ProjectsSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onOpenChange onSelectProject",
+      "line": 208,
+      "file": "frontend/src/components/sections/ProjectsSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onSelectProject",
+      "line": 324,
+      "file": "frontend/src/components/sections/ProjectsSection.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "projects",
+      "line": 29,
+      "file": "frontend/src/components/sections/ProjectsSection.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/sections/PublicationSection.tsx",
+      "file": "frontend/src/components/sections/PublicationSection.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "publication",
+      "line": 12,
+      "file": "frontend/src/components/sections/PublicationSection.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/sections/SkillsSection.tsx",
+      "file": "frontend/src/components/sections/SkillsSection.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setSelectedSkill",
+      "line": 165,
+      "file": "frontend/src/components/sections/SkillsSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onOpenProject",
+      "line": 179,
+      "file": "frontend/src/components/sections/SkillsSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onMouseEnter setHoveredCategory",
+      "line": 215,
+      "file": "frontend/src/components/sections/SkillsSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onMouseLeave setHoveredCategory",
+      "line": 216,
+      "file": "frontend/src/components/sections/SkillsSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onFocus setHoveredCategory",
+      "line": 217,
+      "file": "frontend/src/components/sections/SkillsSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onBlur setHoveredCategory",
+      "line": 218,
+      "file": "frontend/src/components/sections/SkillsSection.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setSelectedSkill",
+      "line": 264,
+      "file": "frontend/src/components/sections/SkillsSection.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "skills",
+      "line": 73,
+      "file": "frontend/src/components/sections/SkillsSection.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/ui/badge.tsx",
+      "file": "frontend/src/components/ui/badge.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/ui/command.tsx",
+      "file": "frontend/src/components/ui/command.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/components/ui/dialog.tsx",
+      "file": "frontend/src/components/ui/dialog.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/data/certifications.ts",
+      "file": "frontend/src/data/certifications.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/data/education.ts",
+      "file": "frontend/src/data/education.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/data/experience.ts",
+      "file": "frontend/src/data/experience.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/data/profile.ts",
+      "file": "frontend/src/data/profile.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/data/projects.ts",
+      "file": "frontend/src/data/projects.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/data/skills.ts",
+      "file": "frontend/src/data/skills.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/index.css",
+      "file": "frontend/src/index.css",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/lib/utils.ts",
+      "file": "frontend/src/lib/utils.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/src/main.tsx",
+      "file": "frontend/src/main.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "frontend/index.html",
+      "file": "frontend/index.html",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "/favicon.svg",
+      "line": 33,
+      "file": "frontend/index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://fonts.googleapis.com",
+      "line": 34,
+      "file": "frontend/index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://fonts.gstatic.com",
+      "line": 35,
+      "file": "frontend/index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap",
+      "line": 37,
+      "file": "frontend/index.html"
+    },
+    {
+      "kind": "id",
+      "value": "root",
+      "line": 60,
+      "file": "frontend/index.html"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Syed Zohaib Karim — Data Scientist &amp; Data Analyst</title>
+    <meta
+      name="description"
+      content="Portfolio of Syed Zohaib Karim, final-year B.Tech CSE student at SRM IST Tiruchirappalli specializing in Data Science, Data Analytics, Machine Learning, NLP, and Full-Stack Engineering."
+    />
+    <meta name="author" content="Syed Zohaib Karim" />
+    <meta
+      name="keywords"
+      content="Syed Zohaib Karim, Data Scientist, Data Analyst, Machine Learning, NLP, Power BI, SQL, Python, SRM IST, Portfolio"
+    />
+    <meta name="theme-color" content="#0B1020" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Syed Zohaib Karim — Data Scientist &amp; Data Analyst" />
+    <meta
+      property="og:description"
+      content="Transforming raw datasets into actionable intelligence through statistical modeling, machine learning pipelines, and interactive analytics."
+    />
+    <meta property="og:image" content="/images/portrait.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Syed Zohaib Karim — Data Scientist &amp; Data Analyst" />
+    <meta
+      name="twitter:description"
+      content="Data Scientist | Data Analyst | ML Enthusiast — Portfolio, Case Studies, IEEE Publication &amp; Credentials."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash before first paint -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('szk-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = stored === 'light' || stored === 'dark' ? stored : prefersDark ? 'dark' : 'light';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="antialiased relative overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

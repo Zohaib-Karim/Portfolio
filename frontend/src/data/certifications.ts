@@ -1,0 +1,263 @@
+import { PLACEHOLDER_LINKS } from './profile';
+
+export type CertificationCategory =
+  | 'All'
+  | 'Data & AI'
+  | 'Cloud'
+  | 'Databases'
+  | 'Web & Programming'
+  | 'Other';
+
+export interface CertificationItem {
+  id: string;
+  title: string;
+  issuer: string;
+  category: Exclude<CertificationCategory, 'All'>;
+  date: string;
+  link: string;
+  featured: boolean;
+  accent?: 'primary' | 'secondary';
+}
+
+export const CERTIFICATION_CATEGORIES: CertificationCategory[] = [
+  'All',
+  'Data & AI',
+  'Cloud',
+  'Databases',
+  'Web & Programming',
+  'Other',
+];
+
+export const certifications: CertificationItem[] = [
+  {
+    id: 'snowpro-associate',
+    title: 'SnowPro Associate: Platform',
+    issuer: 'Snowflake',
+    category: 'Databases',
+    date: 'Mar 2026',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: true,
+    accent: 'primary',
+  },
+  {
+    id: 'oci-ds-2025',
+    title: 'OCI 2025 Certified Data Science Professional',
+    issuer: 'Oracle',
+    category: 'Data & AI',
+    date: 'Oct 2025',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: true,
+    accent: 'primary',
+  },
+  {
+    id: 'oci-genai-2025',
+    title: 'OCI 2025 Certified Generative AI Professional',
+    issuer: 'Oracle',
+    category: 'Data & AI',
+    date: '2025',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: true,
+    accent: 'secondary',
+  },
+  {
+    id: 'oracle-ai-vector',
+    title: 'AI Vector Search Certified Professional',
+    issuer: 'Oracle',
+    category: 'Data & AI',
+    date: 'Oct 2025',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: true,
+    accent: 'secondary',
+  },
+  {
+    id: 'ibm-intro-da',
+    title: 'Introduction to Data Analytics',
+    issuer: 'IBM',
+    category: 'Data & AI',
+    date: '2025',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: true,
+    accent: 'primary',
+  },
+  {
+    id: 'dlai-nlp-vector',
+    title: 'NLP with Classification and Vector Spaces',
+    issuer: 'DeepLearning.AI',
+    category: 'Data & AI',
+    date: '2025',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: true,
+    accent: 'secondary',
+  },
+  {
+    id: 'deloitte-da-sim',
+    title: 'Data Analytics Job Simulation',
+    issuer: 'Deloitte',
+    category: 'Data & AI',
+    date: 'Jul 2025',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'bcg-genai-sim',
+    title: 'GenAI Job Simulation',
+    issuer: 'BCG',
+    category: 'Data & AI',
+    date: 'Sep 2024',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'coursera-ml-spec',
+    title: 'Machine Learning Specialization',
+    issuer: 'Coursera',
+    category: 'Data & AI',
+    date: '2024',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'ibm-python-ds',
+    title: 'Python for Data Science and AI',
+    issuer: 'IBM',
+    category: 'Data & AI',
+    date: '2024',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'ms-powerbi',
+    title: 'Data Visualization with Power BI',
+    issuer: 'Microsoft',
+    category: 'Data & AI',
+    date: '2024',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'ibm-ds-capstone',
+    title: 'Applied Data Science Capstone',
+    issuer: 'IBM',
+    category: 'Data & AI',
+    date: '2024',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'aws-cloud-practitioner',
+    title: 'AWS Cloud Practitioner Essentials',
+    issuer: 'AWS',
+    category: 'Cloud',
+    date: '2024',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'oci-foundations',
+    title: 'OCI Foundations Associate',
+    issuer: 'Oracle',
+    category: 'Cloud',
+    date: '2024',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'gcp-foundations',
+    title: 'Google Cloud Computing Foundations',
+    issuer: 'Google',
+    category: 'Cloud',
+    date: '2024',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'aws-arch-deploy',
+    title: 'Cloud Architecture & Deployment',
+    issuer: 'AWS',
+    category: 'Cloud',
+    date: '2024',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'ucdavis-sql-ds',
+    title: 'SQL for Data Science',
+    issuer: 'UC Davis',
+    category: 'Databases',
+    date: '2024',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'mongodb-toolkit',
+    title: "MongoDB Developer's Toolkit",
+    issuer: 'MongoDB',
+    category: 'Databases',
+    date: '2024',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'coursera-rdbms',
+    title: 'Relational Database Design',
+    issuer: 'Coursera',
+    category: 'Databases',
+    date: '2024',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'meta-react',
+    title: 'Full-Stack Web Development with React',
+    issuer: 'Meta',
+    category: 'Web & Programming',
+    date: '2024',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'udemy-ts-js',
+    title: 'TypeScript & Modern JavaScript',
+    issuer: 'Udemy',
+    category: 'Web & Programming',
+    date: '2024',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'coursera-cpp-dsa',
+    title: 'C++ Programming & Data Structures',
+    issuer: 'Coursera',
+    category: 'Web & Programming',
+    date: '2023',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'google-git',
+    title: 'Git & GitHub Version Control',
+    issuer: 'Google',
+    category: 'Web & Programming',
+    date: '2023',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'google-agile',
+    title: 'Agile & Project Management',
+    issuer: 'Google',
+    category: 'Other',
+    date: '2024',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+  {
+    id: 'ieee-tech-comm',
+    title: 'Technical Communication & Research',
+    issuer: 'IEEE',
+    category: 'Other',
+    date: '2025',
+    link: PLACEHOLDER_LINKS.credentialVerifyBase,
+    featured: false,
+  },
+];
