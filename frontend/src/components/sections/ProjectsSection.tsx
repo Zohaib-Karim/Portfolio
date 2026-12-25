@@ -1,4 +1,5 @@
-import { motion, useReducedMotion } from 'framer-motion';
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
+import { useEffect, useState } from 'react';
 import { ArrowRight, CheckCircle2, ExternalLink, Sparkles } from 'lucide-react';
 import { GithubIcon } from '@/components/common/BrandIcons';
 import { SectionHeader } from '@/components/common/SectionHeader';
@@ -20,20 +21,44 @@ interface ProjectsSectionProps {
 
 export function ProjectsSection({ selectedProject, onSelectProject }: ProjectsSectionProps) {
   const prefersReducedMotion = useReducedMotion();
+  const [featuredIndex, setFeaturedIndex] = useState(() => {
+    const initialIndex = projects.findIndex((project) => project.featured);
+    return initialIndex >= 0 ? initialIndex : 0;
+  });
+  const [isPaused, setIsPaused] = useState(false);
+  const featuredProject = projects[featuredIndex];
+  const gridProjects = projects.filter((project) => project.id !== featuredProject.id);
 
-  const featuredProject = projects.find((p) => p.featured) ?? projects[0];
-  const gridProjects = projects.filter((p) => p.id !== featuredProject.id);
+  useEffect(() => {
+    if (isPaused || selectedProject) return;
+    const timer = window.setInterval(() => {
+      setFeaturedIndex((index) => (index + 1) % projects.length);
+    }, 6000);
+    return () => window.clearInterval(timer);
+  }, [isPaused, selectedProject]);
 
   return (
     <section id="projects" className="py-14 md:py-20">
       <SectionHeader title="Featured Projects" />
 
-      {/* Featured Project Card */}
+      {/* Rotating featured project */}
+      <div
+        onMouseEnter={() => setIsPaused(true)}
+        onMouseLeave={() => setIsPaused(false)}
+        onFocus={() => setIsPaused(true)}
+        onBlur={(event) => {
+          if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
+            setIsPaused(false);
+          }
+        }}
+      >
+      <AnimatePresence mode="wait">
       <motion.div
+        key={featuredProject.id}
         initial={prefersReducedMotion ? undefined : { opacity: 0, y: 20 }}
-        whileInView={prefersReducedMotion ? undefined : { opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.2 }}
-        transition={{ duration: 0.45 }}
+        animate={{ opacity: 1, y: 0, rotateX: 0 }}
+        exit={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: -18, rotateX: -5 }}
+        transition={{ duration: prefersReducedMotion ? 0.15 : 0.5 }}
         className="mb-6"
       >
         <SpotlightCard
@@ -97,6 +122,25 @@ export function ProjectsSection({ selectedProject, onSelectProject }: ProjectsSe
           </div>
         </SpotlightCard>
       </motion.div>
+      </AnimatePresence>
+      <div className="mt-3 flex items-center justify-between gap-3">
+        <p className="font-mono text-xs text-[var(--text-muted)]" aria-live="polite">
+          {String(featuredIndex + 1).padStart(2, '0')} / {String(projects.length).padStart(2, '0')} · rotates every 6 seconds
+        </p>
+        <div className="flex gap-1.5" aria-label="Choose featured project">
+          {projects.map((project, index) => (
+            <button
+              key={project.id}
+              type="button"
+              onClick={() => setFeaturedIndex(index)}
+              aria-label={`Show featured project ${index + 1}: ${project.title}`}
+              aria-current={index === featuredIndex ? 'true' : undefined}
+              className={`h-2.5 rounded-full transition-all ${index === featuredIndex ? 'w-6 bg-[var(--accent-primary)]' : 'w-2.5 bg-[var(--border-glass-hover)] hover:bg-[var(--text-muted)]'}`}
+            />
+          ))}
+        </div>
+      </div>
+      </div>
 
       {/* 3-Column Project Grid */}
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
